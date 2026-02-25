@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; margin: 24px; }
+header h1 { margin: 0 0 4px 0 }
+section { margin-top: 20px }
+.card { border: 1px solid #ddd; padding: 12px; border-radius: 6px; margin: 8px 0; display:flex; gap:12px; align-items:center }
+.card img { width:64px; height:64px; object-fit:cover; border-radius:4px }
+.events-grid { display:flex; flex-direction:column; }

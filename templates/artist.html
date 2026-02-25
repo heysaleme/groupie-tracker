@@ -1,0 +1,46 @@
+{{/* templates/artist.html */}}
+<!doctype html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{.Artist.Name}} — Groupie Tracker</title>
+</head>
+<body>
+<header class="container">
+    <a href="/" class="back">← Назад</a>
+    <h1>{{.Artist.Name}}</h1>
+    <p class="muted">Основана: {{.Artist.CreationDate}}</p>
+</header>
+
+
+<main class="container">
+    <div class="artist">
+        <img src="{{.Artist.Image}}" alt="{{.Artist.Name}}" />
+        <div>
+            <h3>Участники</h3>
+            <ul>
+                {{range .Artist.Members}}<li>{{.}}</li>{{end}}
+            </ul>
+            {{if .Artist.FirstAlbum}}
+            <p class="muted">Первый альбом: {{.Artist.FirstAlbum}}</p>
+            {{end}}
+        </div>
+    </div>
+
+
+    <h3>Концерты</h3>
+    {{if .Events}}
+    <table class="table">
+        <thead><tr><th>Дата</th><th>Локация</th></tr></thead>
+        <tbody>
+        {{range .Events}}<tr><td>{{.Date}}</td><td>{{.Location}}</td></tr>{{end}}
+        </tbody>
+    </table>
+    {{else}}
+    <p class="muted">Нет данных о датах/локациях.</p>
+    {{end}}
+</main>
+</body>
+</html>

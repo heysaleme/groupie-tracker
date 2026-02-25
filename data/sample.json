@@ -1,0 +1,32 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "The Example Band",
+      "image": "https://via.placeholder.com/200",
+      "begin": 2005,
+      "firstAlbum": "2006-09-01",
+      "members": ["Alice", "Bob", "Charlie"]
+    },
+    {
+      "id": 2,
+      "name": "Solo Artist",
+      "image": "https://via.placeholder.com/200",
+      "begin": 2010,
+      "firstAlbum": "2011-03-15",
+      "members": ["Dana"]
+    }
+  ],
+  "locations": [
+    { "id": 1, "city": "New York", "country": "USA" },
+    { "id": 2, "city": "London", "country": "UK" }
+  ],
+  "dates": [
+    { "id": 1, "date": "2025-12-31" },
+    { "id": 2, "date": "2026-01-15" }
+  ],
+  "relation": [
+    { "id": 1, "artistId": 1, "dateId": 1, "locationId": 1 },
+    { "id": 2, "artistId": 2, "dateId": 2, "locationId": 2 }
+  ]
+}
